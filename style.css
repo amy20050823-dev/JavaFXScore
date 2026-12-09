@@ -1,0 +1,10 @@
+.root {
+    -fx-background-color: #eef4ff;
+    -fx-font-family: "Microsoft JhengHei", sans-serif;
+    -fx-font-size: 14px;
+}
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
